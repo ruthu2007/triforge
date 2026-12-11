@@ -1,0 +1,18 @@
+[
+  {
+    "id": "4c4abad8-7ccb-43cc-ae13-983358443fb8",
+    "name": "ruthu",
+    "email": "ruthirapasupathy@gmail.com",
+    "passwordHash": "$2b$10$sFz7RLvELiauNHJfHckw0eL9yWIXINrT/c6szFL76mAYYVuHUfpHy",
+    "kitchen": "foodstall",
+    "createdAt": "2026-09-09T11:04:27.743Z"
+  },
+  {
+    "id": "d3b7626b-056a-4bac-8d5c-acea737345ea",
+    "name": "siva",
+    "email": "siva@gmail.com",
+    "passwordHash": "$2b$10$zEsleYHlD4sO5T/wkhUU5eX2tB27n2P0sXnZoPuuwM4908eYo9EC.",
+    "kitchen": "Anand bhavan",
+    "createdAt": "2026-09-09T11:08:24.560Z"
+  }
+]
